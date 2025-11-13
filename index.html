@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Voyance Divine — Accueil</title>
+  <link rel="stylesheet" href="voyance.css">
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;align-items:center;justify-content:space-between">
+      <div class="logo">
+        <img src="voyant.png" alt="Voyance Divine Logo">
+        <div class="title">Voyance Divine</div>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Accueil</a></li>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="testimonials.html">Témoignages</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="box container">
+        <h1>Voyance Divine</h1>
+        <p>Découvrez les secrets que l’univers murmure pour vous. Guidance, cartes et clarté pour votre avenir.</p>
+        <a class="cta" href="contact.html#book">Prendre une consultation</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="title">Nos spécialités</div>
+        <div class="grid" style="margin-top:18px;">
+          <div class="card"><h3>Consultation amoureuse</h3><p>Guidance personnalisée sur les relations et le cœur.</p></div>
+          <div class="card"><h3>Lecture de cartes</h3><p>Tirage clair et précis pour vos décisions.</p></div>
+          <div class="card"><h3>Guidance spirituelle</h3><p>Reconnectez-vous à votre mission et à vos signes.</p></div>
+          <div class="card"><h3>Purification énergétique</h3><p>Rituel et conseils pour apaiser l’esprit et l’âme.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2025 Voyance Divine — Tous droits réservés · Contact : abdoulbkr988@gmail.com · WhatsApp : +2290158947766
+    </div>
+  </footer>
+  <script>
+const toggle = document.getElementById('menu-toggle');
+const nav = document.querySelector('nav ul');
+
+toggle.addEventListener('click', () => {
+  nav.classList.toggle('show');
+});
+</script>
+
+</body>
+</html>

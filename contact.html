@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Voyance Divine — Contact</title>
+  <link rel="stylesheet" href="voyance.css">
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;align-items:center;justify-content:space-between">
+      <div class="logo">
+        <img src="/img/voyant.png" alt="Voyance Divine Logo">
+        <div class="title">Voyance Divine</div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="testimonials.html">Témoignages</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="title">Contact & Réservation</div>
+        <div class="contact-grid" style="margin-top:20px;">
+          <div class="form">
+            <form action="https://formsubmit.co/abdoulbkr988@gmail.com" method="POST">
+              <!-- formsubmit enverra au mail indiqué -->
+              <input type="hidden" name="_subject" value="Nouveau message - Voyance Divine">
+              <input type="hidden" name="_captcha" value="false">
+              <label for="name">Nom complet</label>
+              <input id="name" name="name" required placeholder="Votre nom complet">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required placeholder="votre@email.com">
+              <label for="service">Service souhaité</label>
+              <input id="service" name="service" placeholder="Ex: Consultation amoureuse">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" placeholder="Décrivez votre demande..." required></textarea>
+              <button type="submit">Envoyer la demande</button>
+            </form>
+          </div>
+
+          <aside class="info">
+            <h3 style="color:var(--gold); margin-bottom:8px;">Autres moyens</h3>
+            <p style="color:var(--muted); margin-bottom:8px;">Email : <strong style="color:var(--accent)">abdoulbkr988@gmail.com</strong></p>
+            <p style="color:var(--muted); margin-bottom:8px;">WhatsApp : <strong style="color:var(--accent)">+2290158947766</strong></p>
+            <p style="color:var(--muted); margin-bottom:8px;">Téléconsultation possible (sur rendez-vous)</p>
+            <a style="display:inline-block;margin-top:12px;background:var(--accent);color:var(--bg-dark);padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:700"
+               href="https://wa.me/2290158947766" target="_blank">Réserver via WhatsApp</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2025 Voyance Divine · abdoulbkr988@gmail.com
+    </div>
+  </footer>
+  <script>
+const toggle = document.getElementById('menu-toggle');
+const nav = document.querySelector('nav ul');
+
+toggle.addEventListener('click', () => {
+  nav.classList.toggle('show');
+});
+</script>
+
+</body>
+</html>

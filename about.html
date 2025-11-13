@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Voyance Divine — À propos</title>
+  <link rel="stylesheet" href="voyance.css">
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;align-items:center;justify-content:space-between">
+      <div class="logo">
+        <img src="voyant.png" alt="Voyance Divine Logo">
+        <div class="title">Voyance Divine</div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="about.html" class="active">À propos</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="testimonials.html">Témoignages</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="title">À propos</div>
+        <div class="about-inner">
+          <div class="about-card">
+            <img src="voyant2.jpeg" alt="Voyance Divine">
+            <h3>Qui sommes-nous ?</h3>
+            <p>Voyance Divine est un espace de guidance spirituelle. Le voyant propose des consultations respectueuses et éclairantes, basées sur l’expérience et la sensibilité. Chaque séance vise à apporter clarté et paix intérieure.</p>
+          </div>
+
+          <div class="about-card">
+            <h3>Notre approche</h3>
+            <p>Nous combinons intuition, tirages de cartes et rituels doux pour aider nos clients à mieux comprendre leurs chemins. Respect, confidentialité et bienveillance sont au cœur de notre pratique.</p>
+            <p style="margin-top:12px;color:var(--muted);font-weight:600;">"Laissez la lumière vous guider."</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2025 Voyance Divine · abdoulbkr988@gmail.com
+    </div>
+  </footer>
+  <script>
+const toggle = document.getElementById('menu-toggle');
+const nav = document.querySelector('nav ul');
+
+toggle.addEventListener('click', () => {
+  nav.classList.toggle('show');
+});
+</script>
+
+</body>
+</html>

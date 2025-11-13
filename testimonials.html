@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Voyance Divine — Témoignages</title>
+  <link rel="stylesheet" href="voyance.css">
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;align-items:center;justify-content:space-between">
+      <div class="logo">
+        <img src="voyant.png" alt="Voyance Divine Logo">
+        <div class="title">Voyance Divine</div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="testimonials.html" class="active">Témoignages</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="title">Témoignages</div>
+        <div class="testi-wrap" style="margin-top:18px;">
+          <div class="testi">
+            <p>"Grâce à la guidance reçue, j'ai retrouvé la confiance en moi et j'ai pris la bonne décision."</p>
+            <div class="name">— Sophie, Mère et entrepreneure</div>
+          </div>
+          <div class="testi">
+            <p>"Précis, doux et professionnel. Les conseils m'ont beaucoup aidé."</p>
+            <div class="name">— Karim, Étudiant</div>
+          </div>
+          <div class="testi">
+            <p>"Expérience apaisante et révélatrice. Je recommande vivement."</p>
+            <div class="name">— Aïcha, Consultante</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2025 Voyance Divine · abdoulbkr988@gmail.com
+    </div>
+  </footer>
+  <script>
+const toggle = document.getElementById('menu-toggle');
+const nav = document.querySelector('nav ul');
+
+toggle.addEventListener('click', () => {
+  nav.classList.toggle('show');
+});
+</script>
+
+</body>
+</html>

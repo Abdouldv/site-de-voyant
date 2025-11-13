@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Voyance Divine — Services</title>
+  <link rel="stylesheet" href="voyance.css">
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;align-items:center;justify-content:space-between">
+      <div class="logo">
+        <img src="voyant.png" alt="Voyance Divine Logo">
+        <div class="title">Voyance Divine</div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="services.html" class="active">Services</a></li>
+          <li><a href="testimonials.html">Témoignages</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="title">Nos Services</div>
+        <div class="grid" style="margin-top:20px;">
+          <div class="card"><img src="voyant.png" alt="" style="height:120px;border-radius:8px;margin-bottom:10px;"><h3>Consultation amoureuse</h3><p>Aide et clarté sur la vie sentimentale.</p></div>
+          <div class="card"><img src="voyant1.jpeg" alt="" style="height:120px;border-radius:8px;margin-bottom:10px;"><h3>Lecture de cartes</h3><p>Tirage pour vos décisions à court terme.</p></div>
+          <div class="card"><img src="voyant3.jpeg" alt="" style="height:120px;border-radius:8px;margin-bottom:10px;"><h3>Guidance spirituelle</h3><p>Support pour trouver votre voie et sens.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2025 Voyance Divine · abdoulbkr988@gmail.com
+    </div>
+  </footer>
+  <script>
+const toggle = document.getElementById('menu-toggle');
+const nav = document.querySelector('nav ul');
+
+toggle.addEventListener('click', () => {
+  nav.classList.toggle('show');
+});
+</script>
+
+</body>
+</html>
